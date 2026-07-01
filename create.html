@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make Your Proposal Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Caveat:wght@600;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="create-wrap">
+  <h1 class="create-title">Make her a page she'll screenshot</h1>
+  <p class="create-sub">Fill this in, pay {{PRICE_PLACEHOLDER}}, get a private link to send. Takes 3 minutes.</p>
+
+  <form id="createForm" class="create-form">
+    <label>Your name
+      <input type="text" id="partnerA" required maxlength="30" placeholder="e.g. Dev">
+    </label>
+
+    <label>Their name
+      <input type="text" id="partnerB" required maxlength="30" placeholder="e.g. Aanya">
+    </label>
+
+    <label>The question you want to ask
+      <input type="text" id="question" required maxlength="80" placeholder="Will you be mine?">
+    </label>
+
+    <label>Line 1 (builds up the moment)
+      <input type="text" id="line1" maxlength="120" placeholder="There's something I've been wanting to ask you.">
+    </label>
+    <label>Line 2
+      <input type="text" id="line2" maxlength="120" placeholder="Not over text. Not in passing. Properly.">
+    </label>
+    <label>Line 3
+      <input type="text" id="line3" maxlength="120" placeholder="So I built you this, instead of just saying it.">
+    </label>
+
+    <label>Your email (so we can send your link as backup)
+      <input type="email" id="contactEmail" maxlength="80" placeholder="you@example.com">
+    </label>
+
+    <button type="submit" id="payBtn">Pay {{PRICE_PLACEHOLDER}} &amp; Get My Link</button>
+    <p class="form-status" id="formStatus"></p>
+  </form>
+
+  <div id="resultBox" class="result-box" style="display:none;">
+    <p class="result-label">Your page is live 🎉</p>
+    <a id="resultLink" class="result-link" href="#" target="_blank"></a>
+    <button id="copyBtn" class="copy-btn">Copy link</button>
+  </div>
+</div>
+
+<script src="/create.js"></script>
+</body>
+</html>

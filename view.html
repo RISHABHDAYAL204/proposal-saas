@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Question For You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Caveat:wght@600;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div id="loadingState" class="loading-state">
+  <p>opening your letter...</p>
+</div>
+
+<div id="errorState" class="loading-state" style="display:none;">
+  <p>This link isn't active. It may not be paid for yet, or the link is wrong.</p>
+</div>
+
+<div id="app" style="display:none;">
+  <!-- SCENE 1: Envelope -->
+  <section class="stage" id="scene-envelope">
+    <div class="envelope-wrap" id="envelopeWrap">
+      <div class="envelope">
+        <div class="env-back"></div>
+        <div class="env-letter"></div>
+        <div class="env-front-l"></div>
+        <div class="env-front-r"></div>
+        <div class="env-flap"></div>
+        <div class="seal">💌</div>
+      </div>
+    </div>
+    <p class="tap-hint">tap the envelope...</p>
+  </section>
+
+  <!-- SCENE 2: Letter build-up -->
+  <section class="stage" id="scene-letter">
+    <div id="letterLines"></div>
+    <button class="next-btn" id="toQuestionBtn">go on then →</button>
+  </section>
+
+  <!-- SCENE 3: The Question -->
+  <section class="stage" id="scene-question">
+    <p class="question-text" id="questionText"></p>
+    <div class="btn-row" id="btnRow">
+      <button class="yes-btn" id="yesBtn">Yes 💛</button>
+      <button class="no-btn" id="noBtn">No</button>
+    </div>
+    <p class="dodge-hint" id="dodgeHint">that button's not going to let you click it, by the way.</p>
+  </section>
+
+  <!-- SCENE 4: Celebration -->
+  <section class="stage" id="scene-yes">
+    <h1 class="yes-heading" id="yesHeading"></h1>
+    <p class="yes-sub">best decision either of you made this year.</p>
+    <p class="stamp-final">— now go tell everyone.</p>
+  </section>
+</div>
+
+<script src="/view.js"></script>
+</body>
+</html>
