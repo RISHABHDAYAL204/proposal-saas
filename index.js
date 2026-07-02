@@ -11,7 +11,7 @@ const PORT = process.env.PORT || 3000;
 const PRICE = Number(process.env.PAGE_PRICE_RUPEES || 30);
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, '..', 'public')));
+app.use(express.static(path.join(__dirname, 'public')));
 
 // Frontend asks this for the current price (so price lives only in .env)
 app.get('/api/config', (req, res) => {
